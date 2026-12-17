@@ -37,7 +37,7 @@
 <rect width="960" height="420" rx="14" fill="url(#wall)"/>
 <g fill="#fff"><circle class="tw" cx="30" cy="70" r="1.4"/><circle class="tw" cx="250" cy="22" r="1.2" style="animation-delay:.7s"/><circle class="tw" cx="310" cy="90" r="1.3" style="animation-delay:1.4s"/><circle class="tw" cx="60" cy="150" r="1.1" style="animation-delay:.3s"/></g>
 <circle cx="292" cy="48" r="14" fill="#fff6d6"/><circle cx="298" cy="44" r="12" fill="#14193a" opacity=".0"/>
-<text x="24" y="26" fill="#e6edf3" font-family="Arial,sans-serif" font-size="18" font-weight="700">Nehimi Gulufa</text>
+
 <rect x="0" y="400" width="960" height="20" fill="#14102a"/>
 <!-- chair -->
 <rect x="84" y="128" width="184" height="200" rx="34" fill="#2b2f4a" stroke="#5b6396" stroke-width="2"/>
