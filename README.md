@@ -3,7 +3,7 @@
 Software Engineer | Full-Stack & Mobile Developer
 Ethiopia | BSc Software Engineering, Wachemo University (2022–2026)
 
-[Kelegebeya App](https://kelegebeya.vercel.app) · [Upwork](https://www.upwork.com/freelancers/~0157b07d5184f94d7a?p=2131724682086322176) · [LinkedIn](https://www.linkedin.com/in/nehimi-gulufa-68294b344) · [Twitter](https://twitter.com/DevNehimi) · [Email](mailto:tibebappexam@gmail.com)
+[Kelegebeya App](https://kelegebeya.vercel.app) · [Upwork](https://www.upwork.com/freelancers/~0157b07d5184f94d7a?p=2131724682086322176) · [LinkedIn](https://www.linkedin.com/in/nehimi-gulufa-68294b344) · [Twitter](https://twitter.com/DevNehimi) · [Email](mailto:nehimigulufa@gmail.com)
 
 ## About
 
@@ -29,6 +29,10 @@ Node.js, Express, MongoDB, Vercel
 - **Backend:** Node.js, Express, PostgreSQL, MongoDB, Firebase, REST APIs
 - **AI:** Prompt engineering, LLM integration, automation
 - **Tools:** Git, GitHub, GitLab, VS Code, Postman, Figma
+
+## GitHub Activity
+
+![Contribution graph](https://ghchart.rshah.org/nehimi)
 
 ## Contact
 
