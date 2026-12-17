@@ -1,15 +1,15 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,12,20,30&height=180&section=header&text=Nehimi%20Gulufa&fontSize=45&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20&%20Mobile%20Engineer%20|%20Flutter%20&%20AI%20Developer&descSize=16&descAlignY=62" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,12,20,30&height=180&section=header&text=Nehimi%20Gulufa&fontSize=45&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20|%20Full-Stack%20&%20Mobile%20Developer&descSize=16&descAlignY=62" width="100%" />
 
   <p>
     <code>📍 Ethiopia 🇪🇹</code> &nbsp;•&nbsp; 
-    <code>🎓 Wachemo University</code> &nbsp;•&nbsp; 
-    <code>📱 Flutter & AI Developer</code>
+    <code>🎓 BSc Software Engineering (2022–2026)</code> &nbsp;•&nbsp; 
+    <code>Wachemo University</code>
   </p>
 
   <p>
     <a href="https://kelegebeya.vercel.app" target="_blank"><img src="https://img.shields.io/badge/✨_Kelegebeya_App-38BDF8?style=for-the-badge&logoColor=white" /></a>
-    <a href="https://t.me/liddonotes/222" target="_blank"><img src="https://img.shields.io/badge/📢_Liddo_Notes_Demo-2563EB?style=for-the-badge&logoColor=white" /></a>
+    <a href="https://www.upwork.com/freelancers/~0157b07d5184f94d7a?p=2131724682086322176" target="_blank"><img src="https://img.shields.io/badge/🟢_Upwork_Profile-14A800?style=for-the-badge&logoColor=white" /></a>
     <a href="mailto:tibebappexam@gmail.com"><img src="https://img.shields.io/badge/📧_Email_Me-10B981?style=for-the-badge&logoColor=white" /></a>
   </p>
 </div>
@@ -20,17 +20,19 @@
 
 > *"Code is poetry written in logic."*
 
-I am a dedicated **Software Engineer & Mobile App Developer** based in Ethiopia, studying at **Wachemo University**. I enjoy building high-performance web applications and cross-platform mobile experiences integrated with **AI capabilities**. I thrive at the intersection of robust backend systems, intelligent automation, and polished user interfaces.
+I am a dedicated **Software Engineer & Mobile App Developer** based in Ethiopia, currently pursuing my **BSc in Software Engineering at Wachemo University (2022–2026)**. I enjoy building high-performance web applications and cross-platform mobile experiences integrated with **AI capabilities**. I thrive at the intersection of robust backend systems, intelligent automation, and polished user interfaces.
+
+- 🗣️ **Languages**: Amharic (Native), English (Fluent)
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Projects (from CV & Upwork)
 
 | Project | Description & Stack | Links |
 | :--- | :--- | :--- |
-| **✨ Kelegebeya App** | AI-integrated web & mobile platform built to boost productivity and learning. <br><br>`Flutter` `React` `Node.js` `AI API` | [Live Demo](https://kelegebeya.vercel.app) |
-| **🤖 Liddo Notes** | Offline-first study companion app with smart note processing and Telegram integration. <br><br>`Flutter` `SQLite` `Telegram Bot API` | [Telegram Demo](https://t.me/liddonotes/222) |
-| **🎓 Remedial Portal** | Streamlined mobile registration system for student course enrollment. <br><br>`Flutter` `Dart` `REST API` | [GitHub](https://github.com/Nehimi) |
+| **🎓 Remedial Class** | University Entrance Study App featuring structured course modules, interactive quizzes, AI tutoring, and automated Telegram receipt verification. <br><br>`Flutter` `Dart` `Firebase` `Telegram Bot API` | [Upwork Portfolio](https://www.upwork.com/freelancers/~0157b07d5184f94d7a?p=2131724682086322176) |
+| **🍸 Dunamis Lounge** | Campus Hospitality & Smart Ordering App combining smart ordering, real-time tracking, student wallet top-ups, and an AI barista assistant. <br><br>`Flutter` `Dart` `Riverpod` | [Upwork Portfolio](https://www.upwork.com/freelancers/~0157b07d5184f94d7a?p=2131724682086322176) |
+| **🔒 Free Auth API** | Production authentication REST API featuring 6-digit email verification, Google OAuth, JWT sessions, and rate limiting. <br><br>`Node.js` `Express` `MongoDB` `Vercel` | [Upwork Portfolio](https://www.upwork.com/freelancers/~0157b07d5184f94d7a?p=2131724682086322176) |
 
 ---
 
@@ -41,7 +43,7 @@ I am a dedicated **Software Engineer & Mobile App Developer** based in Ethiopia,
 | Domain | Technologies & Frameworks |
 | :--- | :--- |
 | **🤖 AI & Automation** | AI Prompt Engineering, LLM Integration, Smart Webhooks, Automation |
-| **📱 Mobile Engineering** | Flutter, Dart, Cross-Platform Architecture, Provider State Management |
+| **📱 Mobile Engineering** | Flutter, Dart, Riverpod, Cross-Platform Architecture, Provider |
 | **🌐 Frontend Development** | React 19, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS3 |
 | **⚙️ Backend & Databases** | Node.js, Express.js, PostgreSQL, MongoDB, Firebase, REST APIs |
 | **🛠️ Dev Tools** | Git, GitHub, GitLab, VS Code, Postman, Figma |
