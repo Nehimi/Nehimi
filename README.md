@@ -32,7 +32,7 @@ Node.js, Express, MongoDB, Vercel
 
 ## GitHub Activity
 
-![Lion running across my contribution graph](https://raw.githubusercontent.com/Nehimi/Nehimi/main/lion-graph.svg?v=6)
+![Nehimi coding at his desk](https://raw.githubusercontent.com/Nehimi/Nehimi/main/developer-desk.svg)
 
 ## Contact
 
